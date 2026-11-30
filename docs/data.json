@@ -24704,24 +24704,30 @@
           "floor_sol": 62.69,
           "listed": 13,
           "sales_24h": 1
+        },
+        {
+          "ts": "2026-11-30T10:10:30.097491+00:00",
+          "floor_sol": 62.5,
+          "listed": 13,
+          "sales_24h": 1
         }
       ],
       "last_signal": "WATCH",
       "current": {
-        "floor_sol": 62.69,
-        "floor_eur": 4126.88,
-        "floor_usdc": 4504.9,
+        "floor_sol": 62.5,
+        "floor_eur": 4090.62,
+        "floor_usdc": 4459.38,
         "listed": 13,
-        "avg_price_24h_sol": 62.5,
+        "avg_price_24h_sol": 62.59495,
         "sales_24h": 1,
         "liquidity_ratio_pct": 7.7,
-        "sales_coverage_hours": 148.6,
+        "sales_coverage_hours": 157.4,
         "holders": null,
         "signal": "WATCH",
         "signal_reason": "1 sale(s) in 24h",
-        "pct_7d": -2.0,
-        "pct_30d": 23.0,
-        "updated_at": "2026-11-30T01:18:39.551249+00:00"
+        "pct_7d": -2.3,
+        "pct_30d": 22.6,
+        "updated_at": "2026-11-30T10:10:30.097491+00:00"
       },
       "ath_sol": 66.465,
       "ath_ts": "2026-11-18T14:53:31+00:00",
@@ -24731,45 +24737,45 @@
       "synced_at": "2026-09-03T15:52:28.625832+00:00",
       "recent_tx": [
         {
-          "type": "delist",
-          "type_label": "Delisted",
-          "price_sol": null,
-          "ts": "2026-11-29T23:48:36+00:00"
+          "type": "list",
+          "type_label": "Listed",
+          "price_sol": 62.5,
+          "ts": "2026-11-30T09:20:45+00:00"
         },
         {
           "type": "buyNow",
           "type_label": "Sale",
-          "price_sol": 62.5,
+          "price_sol": 62.6899,
+          "ts": "2026-11-30T07:48:17+00:00"
+        },
+        {
+          "type": "bid",
+          "type_label": "Offer",
+          "price_sol": 62.6899,
+          "ts": "2026-11-30T07:48:17+00:00"
+        },
+        {
+          "type": "list",
+          "type_label": "Listed",
+          "price_sol": 62.6899,
+          "ts": "2026-11-30T07:19:03+00:00"
+        },
+        {
+          "type": "delist",
+          "type_label": "Delisted",
+          "price_sol": null,
           "ts": "2026-11-29T23:48:36+00:00"
-        },
-        {
-          "type": "list",
-          "type_label": "Listed",
-          "price_sol": 62.69,
-          "ts": "2026-11-29T19:32:06+00:00"
-        },
-        {
-          "type": "list",
-          "type_label": "Listed",
-          "price_sol": 62.7,
-          "ts": "2026-11-29T19:31:09+00:00"
-        },
-        {
-          "type": "list",
-          "type_label": "Listed",
-          "price_sol": 62.7,
-          "ts": "2026-11-29T19:30:11+00:00"
         }
       ],
       "synced_back_to": null,
       "history_complete": false,
       "sync_offset": 15100,
       "history_capped_by_api": true,
-      "last_market_alert_ts": "2026-11-29T23:48:36+00:00",
+      "last_market_alert_ts": "2026-11-30T09:20:45+00:00",
       "recent_alert_keys": [
         {
-          "key": "buyNow:BQzyzMwCmyfWoXsGhcAfbcoCTCkhH5Ze5HeHA7W4DgLS",
-          "ts": "2026-11-29T23:48:36+00:00"
+          "key": "list:D5SM1w16ZTrrcgj4ZAuY9QRVCbtB4w4MjchfSYj4hQAm",
+          "ts": "2026-11-30T09:20:45+00:00"
         }
       ]
     },
@@ -49501,24 +49507,30 @@
           "floor_sol": 22.0,
           "listed": 33,
           "sales_24h": 0
+        },
+        {
+          "ts": "2026-11-30T10:10:30.097491+00:00",
+          "floor_sol": 21.9,
+          "listed": 33,
+          "sales_24h": 0
         }
       ],
       "last_signal": "CAUTION",
       "current": {
-        "floor_sol": 22.0,
-        "floor_eur": 1448.26,
-        "floor_usdc": 1580.92,
+        "floor_sol": 21.9,
+        "floor_eur": 1433.36,
+        "floor_usdc": 1562.56,
         "listed": 33,
-        "avg_price_24h_sol": 22.55,
+        "avg_price_24h_sol": 22.0,
         "sales_24h": 0,
         "liquidity_ratio_pct": 0.0,
-        "sales_coverage_hours": 5.7,
+        "sales_coverage_hours": 4.6,
         "holders": null,
         "signal": "CAUTION",
         "signal_reason": "short-term downtrend",
-        "pct_7d": -10.4,
-        "pct_30d": 15.8,
-        "updated_at": "2026-11-30T01:18:39.551249+00:00"
+        "pct_7d": -10.8,
+        "pct_30d": 15.3,
+        "updated_at": "2026-11-30T10:10:30.097491+00:00"
       },
       "ath_sol": 25.8,
       "ath_ts": "2026-11-22T21:13:36+00:00",
@@ -49530,42 +49542,54 @@
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 20.5925,
-          "ts": "2026-11-30T01:18:03+00:00"
+          "price_sol": 20.5947,
+          "ts": "2026-11-30T10:08:46+00:00"
         },
         {
           "type": "poolUpdate",
           "type_label": "poolUpdate",
-          "price_sol": 20.5925,
-          "ts": "2026-11-30T01:18:03+00:00"
+          "price_sol": 20.5947,
+          "ts": "2026-11-30T10:08:46+00:00"
         },
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 20.5924,
-          "ts": "2026-11-30T01:17:59+00:00"
+          "price_sol": 20.5946,
+          "ts": "2026-11-30T10:08:38+00:00"
         },
         {
           "type": "poolUpdate",
           "type_label": "poolUpdate",
-          "price_sol": 20.5924,
-          "ts": "2026-11-30T01:17:59+00:00"
+          "price_sol": 20.5946,
+          "ts": "2026-11-30T10:08:38+00:00"
         },
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 20.5914,
-          "ts": "2026-11-30T01:17:58+00:00"
+          "price_sol": 20.5936,
+          "ts": "2026-11-30T10:08:37+00:00"
         }
       ],
       "synced_back_to": null,
       "history_complete": false,
       "sync_offset": 15100,
-      "last_market_alert_ts": "2026-11-29T23:27:41+00:00",
+      "last_market_alert_ts": "2026-11-30T10:03:32+00:00",
       "recent_alert_keys": [
         {
+          "key": "list:tUZppZCcQzHmMjrRkk873ubr1KGWmmt7padkm82Jc4g",
+          "ts": "2026-11-30T08:10:46+00:00"
+        },
+        {
           "key": "list:F96GbUEZLwM1KCiHRyfEQzzZQSirSMJn1QXrKqzTNprz",
-          "ts": "2026-11-29T23:27:41+00:00"
+          "ts": "2026-11-30T08:18:36+00:00"
+        },
+        {
+          "key": "list:FFebM3fXLnC4XMRpVf7iiu5ao822F3PjWWxo9Z9xuZLv",
+          "ts": "2026-11-30T09:21:39+00:00"
+        },
+        {
+          "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
+          "ts": "2026-11-30T10:03:32+00:00"
         }
       ],
       "history_capped_by_api": true
@@ -74292,24 +74316,30 @@
           "floor_sol": 3.475,
           "listed": 102,
           "sales_24h": 0
+        },
+        {
+          "ts": "2026-11-30T10:10:30.097491+00:00",
+          "floor_sol": 3.3,
+          "listed": 104,
+          "sales_24h": 6
         }
       ],
-      "last_signal": "CAUTION",
+      "last_signal": "WATCH",
       "current": {
-        "floor_sol": 3.475,
-        "floor_eur": 228.76,
-        "floor_usdc": 249.71,
-        "listed": 102,
-        "avg_price_24h_sol": 3.5,
-        "sales_24h": 0,
-        "liquidity_ratio_pct": 0.0,
-        "sales_coverage_hours": 0.2,
+        "floor_sol": 3.3,
+        "floor_eur": 215.98,
+        "floor_usdc": 235.45,
+        "listed": 104,
+        "avg_price_24h_sol": 3.325,
+        "sales_24h": 6,
+        "liquidity_ratio_pct": 5.8,
+        "sales_coverage_hours": 8.4,
         "holders": null,
-        "signal": "CAUTION",
-        "signal_reason": "short-term downtrend",
-        "pct_7d": -2.7,
-        "pct_30d": 61.6,
-        "updated_at": "2026-11-30T01:18:39.551249+00:00"
+        "signal": "WATCH",
+        "signal_reason": "short-term downtrend, 6 sale(s) in 24h",
+        "pct_7d": -7.6,
+        "pct_30d": 53.5,
+        "updated_at": "2026-11-30T10:10:30.097491+00:00"
       },
       "ath_sol": 5.0,
       "ath_ts": "2026-10-13T01:15:51+00:00",
@@ -74321,52 +74351,100 @@
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 3.0705,
-          "ts": "2026-11-30T01:18:38+00:00"
+          "price_sol": 2.863,
+          "ts": "2026-11-30T10:09:47+00:00"
         },
         {
           "type": "poolUpdate",
           "type_label": "poolUpdate",
-          "price_sol": 3.0705,
-          "ts": "2026-11-30T01:18:38+00:00"
+          "price_sol": 2.863,
+          "ts": "2026-11-30T10:09:47+00:00"
         },
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 3.0704,
-          "ts": "2026-11-30T01:18:34+00:00"
+          "price_sol": 2.863,
+          "ts": "2026-11-30T10:09:41+00:00"
         },
         {
           "type": "poolUpdate",
           "type_label": "poolUpdate",
-          "price_sol": 3.0704,
-          "ts": "2026-11-30T01:18:34+00:00"
+          "price_sol": 2.863,
+          "ts": "2026-11-30T10:09:41+00:00"
         },
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 3.0694,
-          "ts": "2026-11-30T01:18:33+00:00"
+          "price_sol": 2.8629,
+          "ts": "2026-11-30T10:09:31+00:00"
         }
       ],
       "synced_back_to": null,
       "history_complete": false,
       "sync_offset": 15100,
-      "last_market_alert_ts": "2026-11-30T01:06:04+00:00",
+      "last_market_alert_ts": "2026-11-30T10:07:31+00:00",
       "recent_alert_keys": [
         {
+          "key": "list:4L1zz5FEfBCeEd3vPYxns5cFzybiQE7JT9jL23PSCB9B",
+          "ts": "2026-11-30T08:11:44+00:00"
+        },
+        {
+          "key": "list:vQMrfHDSgsijdTA9raVQ83B5G2y1cLK5ZqT5f2LcPb6",
+          "ts": "2026-11-30T08:12:19+00:00"
+        },
+        {
           "key": "list:HuEPPdMPSXgP1ep725r5JHbX7PspBZeKrosQn1EYhP5T",
-          "ts": "2026-11-30T01:06:04+00:00"
+          "ts": "2026-11-30T08:12:46+00:00"
+        },
+        {
+          "key": "list:8RLVhBocGXcXdmKWDJzo9zV3WDxCezApceWYN5JKdLk7",
+          "ts": "2026-11-30T08:20:58+00:00"
+        },
+        {
+          "key": "list:BKSK6wHK6ZbEmSFz4AYW31UFCEepXANrUfqNv17xi6K8",
+          "ts": "2026-11-30T08:22:22+00:00"
+        },
+        {
+          "key": "list:jVTVvGvcZJV7XUjcFrNaML3c6ez6j2rffU5PTs5797d",
+          "ts": "2026-11-30T08:58:20+00:00"
+        },
+        {
+          "key": "list:jVTVvGvcZJV7XUjcFrNaML3c6ez6j2rffU5PTs5797d",
+          "ts": "2026-11-30T09:01:22+00:00"
+        },
+        {
+          "key": "buyNow:jVTVvGvcZJV7XUjcFrNaML3c6ez6j2rffU5PTs5797d",
+          "ts": "2026-11-30T09:32:23+00:00"
+        },
+        {
+          "key": "list:HuEPPdMPSXgP1ep725r5JHbX7PspBZeKrosQn1EYhP5T",
+          "ts": "2026-11-30T09:47:33+00:00"
+        },
+        {
+          "key": "list:FRSFfRGR2DyauzSrypXuN3K5ysXxu65AAKTw1YcMg2HF",
+          "ts": "2026-11-30T09:48:24+00:00"
+        },
+        {
+          "key": "list:BKSK6wHK6ZbEmSFz4AYW31UFCEepXANrUfqNv17xi6K8",
+          "ts": "2026-11-30T09:54:25+00:00"
+        },
+        {
+          "key": "list:HuEPPdMPSXgP1ep725r5JHbX7PspBZeKrosQn1EYhP5T",
+          "ts": "2026-11-30T10:05:41+00:00"
+        },
+        {
+          "key": "list:FRSFfRGR2DyauzSrypXuN3K5ysXxu65AAKTw1YcMg2HF",
+          "ts": "2026-11-30T10:07:31+00:00"
         }
       ],
       "history_capped_by_api": true
     }
   },
-  "last_update": "2026-11-30T01:18:39.551249+00:00",
-  "sol_eur": 65.83,
-  "sol_usdc": 71.86,
+  "last_update": "2026-11-30T10:10:30.097491+00:00",
+  "sol_eur": 65.45,
+  "sol_usdc": 71.35,
   "total_holders_naive": null,
-  "last_heartbeat_ts": "2026-11-30T01:18:39.551249+00:00",
+  "last_heartbeat_ts": "2026-11-30T10:10:30.097491+00:00",
   "coverage_debug": {
     "tomorrowland_winter": {
       "coverage_hours": 0.98,

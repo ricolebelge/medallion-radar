@@ -24752,24 +24752,30 @@
           "floor_sol": 64.0,
           "listed": 8,
           "sales_24h": 4
+        },
+        {
+          "ts": "2026-12-05T05:43:43.082988+00:00",
+          "floor_sol": 66.65,
+          "listed": 7,
+          "sales_24h": 4
         }
       ],
       "last_signal": "WATCH",
       "current": {
-        "floor_sol": 64.0,
-        "floor_eur": 3398.4,
-        "floor_usdc": 3680.64,
-        "listed": 8,
-        "avg_price_24h_sol": 66.8325,
+        "floor_sol": 66.65,
+        "floor_eur": 3539.78,
+        "floor_usdc": 3833.71,
+        "listed": 7,
+        "avg_price_24h_sol": 66.5125,
         "sales_24h": 4,
-        "liquidity_ratio_pct": 50.0,
-        "sales_coverage_hours": 17.0,
+        "liquidity_ratio_pct": 57.1,
+        "sales_coverage_hours": 22.9,
         "holders": null,
         "signal": "WATCH",
-        "signal_reason": "4 sale(s) in 24h",
-        "pct_7d": 2.0,
-        "pct_30d": 25.6,
-        "updated_at": "2026-12-04T23:53:29.751232+00:00"
+        "signal_reason": "4 sale(s) in 24h, near all-time high (partial ATH/ATL, reduced reliability)",
+        "pct_7d": 6.2,
+        "pct_30d": 30.8,
+        "updated_at": "2026-12-05T05:43:43.082988+00:00"
       },
       "ath_sol": 68.48,
       "ath_ts": "2026-12-04T15:28:13+00:00",
@@ -24778,6 +24784,18 @@
       "history_synced": true,
       "synced_at": "2026-09-03T15:52:28.625832+00:00",
       "recent_tx": [
+        {
+          "type": "buyNow",
+          "type_label": "Sale",
+          "price_sol": 64.0,
+          "ts": "2026-12-05T04:20:34+00:00"
+        },
+        {
+          "type": "bid",
+          "type_label": "Offer",
+          "price_sol": 64.0,
+          "ts": "2026-12-05T04:20:34+00:00"
+        },
         {
           "type": "cancelBid",
           "type_label": "Offer cancelled",
@@ -24795,29 +24813,17 @@
           "type_label": "Offer",
           "price_sol": 0.0105,
           "ts": "2026-12-04T22:35:07+00:00"
-        },
-        {
-          "type": "cancelBid",
-          "type_label": "Offer cancelled",
-          "price_sol": null,
-          "ts": "2026-12-04T22:33:44+00:00"
-        },
-        {
-          "type": "bid",
-          "type_label": "Offer",
-          "price_sol": 62.0,
-          "ts": "2026-12-04T22:33:23+00:00"
         }
       ],
       "synced_back_to": null,
       "history_complete": false,
       "sync_offset": 15100,
       "history_capped_by_api": true,
-      "last_market_alert_ts": "2026-12-04T22:30:37+00:00",
+      "last_market_alert_ts": "2026-12-05T04:20:34+00:00",
       "recent_alert_keys": [
         {
-          "key": "list:9WCiHFsunP8uw2RjTbXdpD6poMVUtcP5wHmLqy4DJt8i",
-          "ts": "2026-12-04T22:30:37+00:00"
+          "key": "buyNow:7p1mzWNtyx8TqZfxN7AginQKyDBcoZcze4sQ53DAUd4E",
+          "ts": "2026-12-05T04:20:34+00:00"
         }
       ]
     },
@@ -49597,24 +49603,30 @@
           "floor_sol": 24.0,
           "listed": 30,
           "sales_24h": 0
+        },
+        {
+          "ts": "2026-12-05T05:43:43.082988+00:00",
+          "floor_sol": 24.536,
+          "listed": 29,
+          "sales_24h": 3
         }
       ],
-      "last_signal": "WATCH",
+      "last_signal": "BUY SIGNAL",
       "current": {
-        "floor_sol": 24.0,
-        "floor_eur": 1274.4,
-        "floor_usdc": 1380.24,
-        "listed": 30,
-        "avg_price_24h_sol": 23.27545,
-        "sales_24h": 0,
-        "liquidity_ratio_pct": 0.0,
-        "sales_coverage_hours": 3.6,
+        "floor_sol": 24.536,
+        "floor_eur": 1303.11,
+        "floor_usdc": 1411.31,
+        "listed": 29,
+        "avg_price_24h_sol": 23.516966666666665,
+        "sales_24h": 3,
+        "liquidity_ratio_pct": 10.3,
+        "sales_coverage_hours": 9.3,
         "holders": null,
-        "signal": "WATCH",
-        "signal_reason": "near all-time high (partial ATH/ATL, reduced reliability)",
-        "pct_7d": 6.4,
-        "pct_30d": 26.5,
-        "updated_at": "2026-12-04T23:53:29.751232+00:00"
+        "signal": "BUY SIGNAL",
+        "signal_reason": "short-term uptrend, 3 sale(s) in 24h, near all-time high (partial ATH/ATL, reduced reliability)",
+        "pct_7d": 8.8,
+        "pct_30d": 29.7,
+        "updated_at": "2026-12-05T05:43:43.082988+00:00"
       },
       "ath_sol": 25.8,
       "ath_ts": "2026-11-22T21:13:36+00:00",
@@ -49626,126 +49638,122 @@
         {
           "type": "list",
           "type_label": "Listed",
-          "price_sol": 29.3975,
-          "ts": "2026-12-04T23:49:37+00:00"
+          "price_sol": 29.3937,
+          "ts": "2026-12-05T05:40:34+00:00"
         },
         {
           "type": "list",
           "type_label": "Listed",
-          "price_sol": 29.3976,
-          "ts": "2026-12-04T23:47:05+00:00"
+          "price_sol": 29.3938,
+          "ts": "2026-12-05T05:37:21+00:00"
         },
         {
           "type": "list",
           "type_label": "Listed",
-          "price_sol": 29.3976,
-          "ts": "2026-12-04T23:43:58+00:00"
+          "price_sol": 29.3938,
+          "ts": "2026-12-05T05:36:17+00:00"
         },
         {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 19.658,
-          "ts": "2026-12-04T23:36:08+00:00"
+          "price_sol": 19.6789,
+          "ts": "2026-12-05T05:26:26+00:00"
         },
         {
           "type": "poolUpdate",
           "type_label": "poolUpdate",
-          "price_sol": 19.658,
-          "ts": "2026-12-04T23:36:08+00:00"
+          "price_sol": 19.6789,
+          "ts": "2026-12-05T05:26:26+00:00"
         }
       ],
       "synced_back_to": null,
       "history_complete": false,
       "sync_offset": 15100,
-      "last_market_alert_ts": "2026-12-04T23:49:37+00:00",
+      "last_market_alert_ts": "2026-12-05T05:40:34+00:00",
       "recent_alert_keys": [
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T21:54:52+00:00"
-        },
-        {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T21:54:58+00:00"
+          "ts": "2026-12-05T03:45:16+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T21:58:40+00:00"
+          "ts": "2026-12-05T03:50:19+00:00"
+        },
+        {
+          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
+          "ts": "2026-12-05T04:02:35+00:00"
         },
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T22:13:03+00:00"
-        },
-        {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T22:13:42+00:00"
+          "ts": "2026-12-05T04:04:13+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T22:17:46+00:00"
+          "ts": "2026-12-05T04:09:13+00:00"
+        },
+        {
+          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
+          "ts": "2026-12-05T04:21:54+00:00"
         },
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T22:31:42+00:00"
+          "ts": "2026-12-05T04:23:15+00:00"
         },
         {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T22:31:57+00:00"
-        },
-        {
-          "key": "list:8CY3zHo2ryni2HgQrmLkThxuHWHapkovTdQnfsvXQKkp",
-          "ts": "2026-12-04T22:34:28+00:00"
+          "key": "buyNow:BsNHwYdLxy95mJ1CNgRzdQGc95jBXq5c9H4puPohGQ7M",
+          "ts": "2026-12-05T04:28:03+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T22:36:18+00:00"
+          "ts": "2026-12-05T04:28:05+00:00"
+        },
+        {
+          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
+          "ts": "2026-12-05T04:40:31+00:00"
         },
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T22:50:10+00:00"
-        },
-        {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T22:50:26+00:00"
+          "ts": "2026-12-05T04:42:02+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T22:55:44+00:00"
+          "ts": "2026-12-05T04:45:38+00:00"
+        },
+        {
+          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
+          "ts": "2026-12-05T04:59:45+00:00"
         },
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T23:08:36+00:00"
-        },
-        {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T23:10:13+00:00"
+          "ts": "2026-12-05T05:00:25+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T23:13:27+00:00"
+          "ts": "2026-12-05T05:04:49+00:00"
+        },
+        {
+          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
+          "ts": "2026-12-05T05:18:03+00:00"
         },
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T23:26:14+00:00"
-        },
-        {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T23:27:57+00:00"
+          "ts": "2026-12-05T05:19:48+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T23:31:19+00:00"
+          "ts": "2026-12-05T05:23:10+00:00"
+        },
+        {
+          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
+          "ts": "2026-12-05T05:36:17+00:00"
         },
         {
           "key": "list:9UejiMDXjzRJXiS6AGfBnwTqMd4zEDn4SqnxBNHGNCN5",
-          "ts": "2026-12-04T23:43:58+00:00"
-        },
-        {
-          "key": "list:DKnWDsHPxtD2Hgo9URpSzh6g9fMstwzqZmesYeSuMDrh",
-          "ts": "2026-12-04T23:47:05+00:00"
+          "ts": "2026-12-05T05:37:21+00:00"
         },
         {
           "key": "list:6KHRXT2CAy8JoT4R5Xdfs1zPsUAHCJzdTSy6V8UTUzQr",
-          "ts": "2026-12-04T23:49:37+00:00"
+          "ts": "2026-12-05T05:40:34+00:00"
         }
       ],
       "history_capped_by_api": true
@@ -74520,24 +74528,30 @@
           "floor_sol": 3.769,
           "listed": 94,
           "sales_24h": 0
+        },
+        {
+          "ts": "2026-12-05T05:43:43.082988+00:00",
+          "floor_sol": 3.8948,
+          "listed": 93,
+          "sales_24h": 0
         }
       ],
       "last_signal": "WATCH",
       "current": {
-        "floor_sol": 3.769,
-        "floor_eur": 200.13,
-        "floor_usdc": 216.76,
-        "listed": 94,
-        "avg_price_24h_sol": 3.537008888888889,
+        "floor_sol": 3.8948,
+        "floor_eur": 206.85,
+        "floor_usdc": 224.03,
+        "listed": 93,
+        "avg_price_24h_sol": 3.5602080000000003,
         "sales_24h": 0,
         "liquidity_ratio_pct": 0.0,
-        "sales_coverage_hours": 3.3,
+        "sales_coverage_hours": 0.7,
         "holders": null,
         "signal": "WATCH",
         "signal_reason": "No clear movement.",
-        "pct_7d": 8.4,
-        "pct_30d": 76.4,
-        "updated_at": "2026-12-04T23:53:29.751232+00:00"
+        "pct_7d": 12.0,
+        "pct_30d": 82.5,
+        "updated_at": "2026-12-05T05:43:43.082988+00:00"
       },
       "ath_sol": 5.0,
       "ath_ts": "2026-10-13T01:15:51+00:00",
@@ -74547,74 +74561,49 @@
       "synced_at": "2026-09-03T15:52:28.625832+00:00",
       "recent_tx": [
         {
-          "type": "delist",
-          "type_label": "Delisted",
-          "price_sol": null,
-          "ts": "2026-12-04T23:50:38+00:00"
-        },
-        {
-          "type": "delist",
-          "type_label": "Delisted",
-          "price_sol": null,
-          "ts": "2026-12-04T23:50:38+00:00"
-        },
-        {
-          "type": "delist",
-          "type_label": "Delisted",
-          "price_sol": null,
-          "ts": "2026-12-04T23:50:38+00:00"
-        },
-        {
           "type": "bid",
           "type_label": "Offer",
-          "price_sol": 1.9115,
-          "ts": "2026-12-04T23:49:50+00:00"
+          "price_sol": 3.1101,
+          "ts": "2026-12-05T05:43:38+00:00"
         },
         {
           "type": "poolUpdate",
           "type_label": "poolUpdate",
-          "price_sol": 1.9115,
-          "ts": "2026-12-04T23:49:50+00:00"
+          "price_sol": 3.1101,
+          "ts": "2026-12-05T05:43:38+00:00"
+        },
+        {
+          "type": "bid",
+          "type_label": "Offer",
+          "price_sol": 3.1101,
+          "ts": "2026-12-05T05:43:28+00:00"
+        },
+        {
+          "type": "poolUpdate",
+          "type_label": "poolUpdate",
+          "price_sol": 3.1101,
+          "ts": "2026-12-05T05:43:28+00:00"
+        },
+        {
+          "type": "bid",
+          "type_label": "Offer",
+          "price_sol": 3.1101,
+          "ts": "2026-12-05T05:43:17+00:00"
         }
       ],
       "synced_back_to": null,
       "history_complete": false,
       "sync_offset": 15100,
       "last_market_alert_ts": "2026-12-04T23:07:48+00:00",
-      "recent_alert_keys": [
-        {
-          "key": "list:3pPgiat6NUBiLCYFectZifZjCZjYtVRXsTcBejRZE6u6",
-          "ts": "2026-12-04T21:55:32+00:00"
-        },
-        {
-          "key": "list:DKJf3hYiXTWtbeYYcmXsWzer6M634T6wtuZFJxJkb2uE",
-          "ts": "2026-12-04T22:26:30+00:00"
-        },
-        {
-          "key": "list:2DKjbR3wrHbdGbyrBLRYxp9tYkRXqxCtZjR2viuLQ4pt",
-          "ts": "2026-12-04T22:31:52+00:00"
-        },
-        {
-          "key": "list:BKSK6wHK6ZbEmSFz4AYW31UFCEepXANrUfqNv17xi6K8",
-          "ts": "2026-12-04T22:31:57+00:00"
-        },
-        {
-          "key": "list:2DKjbR3wrHbdGbyrBLRYxp9tYkRXqxCtZjR2viuLQ4pt",
-          "ts": "2026-12-04T22:35:03+00:00"
-        },
-        {
-          "key": "list:BKSK6wHK6ZbEmSFz4AYW31UFCEepXANrUfqNv17xi6K8",
-          "ts": "2026-12-04T23:07:48+00:00"
-        }
-      ],
+      "recent_alert_keys": [],
       "history_capped_by_api": true
     }
   },
-  "last_update": "2026-12-04T23:53:29.751232+00:00",
-  "sol_eur": 53.1,
-  "sol_usdc": 57.51,
+  "last_update": "2026-12-05T05:43:43.082988+00:00",
+  "sol_eur": 53.11,
+  "sol_usdc": 57.52,
   "total_holders_naive": null,
-  "last_heartbeat_ts": "2026-12-04T23:53:29.751232+00:00",
+  "last_heartbeat_ts": "2026-12-05T05:43:43.082988+00:00",
   "coverage_debug": {
     "tomorrowland_winter": {
       "coverage_hours": 0.98,
